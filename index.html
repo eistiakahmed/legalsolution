@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Legal Solution</title>
+  </head>
+  <body>
+    <header class="max-w-6xl m-auto mt-5">
+      <nav class="flex justify-between items-center">
+        <div>
+          <img src="./images/logo2.png" alt="logo2" />
+        </div>
+        <div class="flex gap-8 items-center">
+          <h3 class="texl-base font-semibold text-[#707070]">Home</h3>
+          <h3 class="texl-base font-semibold text-[#707070]">
+            Services <i class="fa-solid fa-angle-right"></i>
+          </h3>
+          <h3 class="texl-base font-semibold text-[#707070]">
+            Cases <i class="fa-solid fa-angle-right"></i>
+          </h3>
+          <h3 class="texl-base font-semibold text-[#707070]">
+            Blog <i class="fa-solid fa-angle-right"></i>
+          </h3>
+          <h3 class="texl-base font-semibold text-[#707070]">
+            Contact Us <i class="fa-solid fa-angle-right"></i>
+          </h3>
+        </div>
+        <div>
+          <button
+            class="bg-[#B68C5A] text-white w-56 h-16 rounded-lg pl-7 pr-7 pt-4 pb-5 font-semibold text-lg"
+          >
+            Free Consultation
+          </button>
+        </div>
+      </nav>
+      <div class="relative h-[550px] mt-12 rounded-lg overflow-hidden">
+        <!-- Background Image with Gradient -->
+        <div
+          class="absolute inset-0 bg-[url('./images/banner.png')] bg-cover bg-center"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-black/50 to-transparent"
+          ></div>
+        </div>
+        <div
+          class="relative z-10 flex flex-col items-center justify-center h-full p-12 text-white"
+        >
+          <h1 class="text-7xl font-bold mb-4 text-center">
+            We Provide Effective <br />
+            Legal Solutions
+          </h1>
+          <p class="text-lg mb-6 max-w-xl text-[#d9d6d6f4] mt-2.5">
+            There are many variations of passages of Lorem Ipsum available, but
+            the majority have suffered alteration in some form, by injected
+            humour.
+          </p>
+          <div class=" flex items-center gap-5">
+            <input placeholder="Search your services" type="text" class="bg-white w-[500px] h-16 placeholder-gray-400 pl-5 placeholder:text-lg rounded-lg">
+            <button
+              class="bg-[#B68C5A] hover:bg-orange-200 text-white w-44 px-6 py-3 font-semibold h-16 text-xl
+              rounded-lg">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main></main>
+    <footer></footer>
+  </body>
+</html>
